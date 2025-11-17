@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luiz Felipe Carvalho | Portfolio para o Lab da DIO</title>
+  <meta name="description"
+    content="Portfólio da desenvolvedora front-end Elidiana Andrade para compartilhar projetos e habilidades desenvolvidas e alterada por luiz felipe carvalho para entraga de trabado DIO.">
+
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+  <header class="header">
+    <nav class="header__nav">
+      <ul class="menu menu--principal">
+        <li class="menu__item">
+          <a class="menu__link active" href="#home">
+            <span class="menu__text">Home</span>
+          </a>
+        </li>
+        <li class="menu__item">
+          <a class="menu__link" href="#projetos">
+            <span class="menu__text">Projetos</span>
+          </a>
+        </li>
+        <li class="menu__item">
+          <a class="menu__link" href="#sobre">
+            <span class="menu__text">Sobre</span>
+          </a>
+        </li>
+        <li class="menu__item">
+          <a class="menu__link" href="#contato">
+            <span class="menu__text">Contato</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <div class="header__brand">
+      <a href="#home">
+        <img class="brand__logo" src="assets/images/logo-ea.png" alt="Logo EA">
+      </a>
+    </div>
+    <div class="header__toggle">
+      <i id="toggleTheme" class="bi bi-sun"></i>
+    </div>
+  </header>
+  <nav class="nav--mobile">
+    <ul class="menu menu--mobile">
+      <li class="menu__item">
+        <a class="menu__link active" href="#home">
+          <i class="menu__icon bi bi-house-door"></i>
+          <span class="menu__text">Home</span>
+        </a>
+      </li>
+      <li class="menu__item">
+        <a class="menu__link" href="#projetos">
+          <i class="menu__icon bi bi-window-stack"></i>
+          <span class="menu__text">Projetos</span>
+        </a>
+      </li>
+      <li class="menu__item">
+        <a class="menu__link" href="#sobre">
+          <i class="menu__icon bi bi-person"></i>
+          <span class="menu__text">Sobre</span>
+        </a>
+      </li>
+      <li class="menu__item">
+        <a class="menu__link" href="#contato">
+          <i class="menu__icon bi bi-envelope"></i>
+          <span class="menu__text">Contato</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <main id="home">
+    <div class="main__content1">
+      <h1><b>Soluções Criativas &</b> Desenvolvimento Front-end</h1>
+      <p>Luiz felipe Carvalho | Trabalho realizado no curso da DIO.</p>
+      <ul class="menu menu--social">
+        <li>
+          <a class="menu__link" href="https://github.com/Felipexvv" target="_blank">
+            <i class="menu__icon bi bi-github"></i>
+          </a>
+        </li>
+        <li>
+          <a class="menu__link" href="https://www.linkedin.com/in/felipexvv/" target="_blank">
+            <i class="menu__icon bi bi-linkedin"></i>
+          </a>
+        </li>
+        <li>
+          <a class="menu__link" href="" target="_blank">
+            <i class="menu__icon bi bi-instagram"></i>
+          </a>
+        </li>
+      </ul>
+      <a href="#projetos">
+        <button class="btn btn--primary">
+          <span>Ver Projetos</span>
+          <i class="bi bi-arrow-down-right"></i>
+        </button>
+      </a>
+    </div>
+
+  </main>
+
+  <section class="technologies">
+    <h2>Conhecimento nas principais tecnologias do mercado</h2>
+    <ul class="technologies__list">
+      <li class="technologies__item">
+        <img class="technologies__logo" src="assets/images/technologies/html.png" alt="logo html">
+      </li>
+      <li class="technologies__item">
+        <img class="technologies__logo" src="assets/images/technologies/css.png" alt="logo css">
+      </li>
+      <li class="technologies__item">
+        <img class="technologies__logo" src="assets/images/technologies/javaScript.png" alt="logo JavaScript">
+      </li>
+    </ul>
+  </section>
+
+  <section id="projetos" class="projects">
+    <h2>Projetos</h2>
+    <div class="projects__container">
+      <div class="projects__card">
+        <img class="card__cover" src="assets/images/projects/yu-gi-oh.png" alt="YU-GI-OH">
+        <div class="card__body">
+          <h3 class="card__title">YU-GI-OH</h3>
+          <p class="card__description">Game de pedra papel tesoura</p>
+          <ul class="card__list">
+            <li class="card__item">Visualização de cartas viradas;</li>
+            <li class="card__item">Escolher carta para game | placar dinamico;</li>
+            <li class="card__item">Ganhar ou perder | botao de mais uma vez.</li>
+          </ul>
+          <ul class="technologies__list">
+            <li class="technologies__item">
+              <img class="technologies__logo" src="assets/images/technologies/html.png" alt="logo html">
+            </li>
+            <li class="technologies__item">
+              <img class="technologies__logo" src="assets/images/technologies/css.png" alt="logo css">
+            </li>
+            <li class="technologies__item">
+              <img class="technologies__logo" src="assets/images/technologies/javaScript.png" alt="logo JavaScript">
+            </li>
+          </ul>
+          <div class="card__buttons">
+            <button class="btn btn--primary">
+              <span>Prévia</span>
+              <i class="bi bi-arrow-up-right"></i>
+            </button>
+            <button class="btn">
+              <span>Repositório</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="projects__card card--reverse">
+        <img class="card__cover" src="assets/images/projects/jogo da memoria.png" alt="Jogo da memoria">
+        <div class="card__body">
+          <h3 class="card__title">Jogo da memoria</h3>
+          <p class="card__description">Jogo simples da memoria.</p>
+          <ul class="card__list">
+            <li class="card__item">Virar cartas certas | Erros cartas erradas viram de novo;</li>
+            <li class="card__item">game funcional simples.</li>
+          </ul>
+          <ul class="technologies__list">
+            <li class="technologies__item">
+              <img class="technologies__logo" src="assets/images/technologies/html.png" alt="logo html">
+            </li>
+            <li class="technologies__item">
+              <img class="technologies__logo" src="assets/images/technologies/css.png" alt="logo css">
+            </li>
+            <li class="technologies__item">
+              <img class="technologies__logo" src="assets/images/technologies/javaScript.png" alt="logo JavaScript">
+            </li>
+          </ul>
+          <div class="card__buttons">
+            <button class="btn btn--primary">
+              <span>Prévia</span>
+              <i class="bi bi-arrow-up-right"></i>
+            </button>
+            <button class="btn">
+              <span>Repositório</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="projects__card">
+        <img class="card__cover" src="assets/images/projects/piano.png" alt="Piano simulador">
+        <div class="card__body">
+          <h3 class="card__title">Piano</h3>
+          <p class="card__description">Simulador de piano funcional.</p>
+          <ul class="card__list">
+            <li class="card__item">Teclas funcionais;</li>
+            <li class="card__item">ocultacao de teclas;</li>
+          </ul>
+          <ul class="technologies__list">
+            <li class="technologies__item">
+              <img class="technologies__logo" src="assets/images/technologies/html.png" alt="logo html">
+            </li>
+            <li class="technologies__item">
+              <img class="technologies__logo" src="assets/images/technologies/css.png" alt="logo css">
+            </li>
+            <li class="technologies__item">
+              <img class="technologies__logo" src="assets/images/technologies/javaScript.png" alt="logo JavaScript">
+            </li>
+          </ul>
+          <div class="card__buttons">
+            <button class="btn btn--primary">
+              <span>Prévia</span>
+              <i class="bi bi-arrow-up-right"></i>
+            </button>
+            <button class="btn">
+              <span>Repositório</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <a href="https://github.com/Felipexvv">
+        <button class="btn btn--primary">
+          <span>Ver Todos os Projetos</span>
+          <i class="bi bi-arrow-up-right"></i>
+        </button>
+      </a>
+    </div>
+  </section>
+
+  <section id="sobre" class="about">
+    <div class="about__content1">
+      <img class="about__photo" src="assets/images/avatarr.jpg" alt="">
+      <div class="about__description">
+        <h2>Sobre mim</h2>
+        <p>
+          Olá! Me Chamo Luiz Felipe sou estudante de Engenharia de Software no CENTRO UNIVERSITÁRIO INTERNACIONAL -
+          UNINTER e um entusiasta da programação com foco em Java e desenvolvimento Backend. Com uma sólida base em
+          fundamentos de programação e um desejo constante de aprender, estou buscando uma oportunidade de estágio
+          remoto para aplicar minhas habilidades e crescer no campo da tecnologia.
+        </p>
+        <div class="about__icons">
+          <i class="bi bi-translate"></i>
+          <span>Inglês: Intermediário</span>
+        </div>
+        <div class="description__buttons">
+          <a href="https://www.linkedin.com/in/felipexvv/" target="_blank">
+            <button class="btn btn--primary">
+              <span>Conecte-se Comigo</span>
+              <i class="bi bi-arrow-up-right"></i>
+            </button>
+          </a>
+          <a href="">
+            <button class="btn">
+              <span>Currículo</span>
+            </button>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="about__content2">
+      <div class="col1">
+        <div class="row1">
+          <h3>Formação</h3>
+          <h4>Engenharia de software</h4>
+          <span>dez 2023 - Atualmente</span>
+          <div class="about__icons">
+            <i class="bi bi-bank"></i>
+            <span>Universidade Uninter</span>
+          </div>
+
+        </div>
+
+        <div class="col2">
+          <h3>Cursos</h3>
+          <div id="accordion">
+            <div class="accordion__item active">
+              <button class="accordion__header start">
+                <span>Bootcamp Santander 2024 - Backend com Java DIO</span>
+                <i class="bi bi-caret-down-fill"></i>
+              </button>
+              <div class="accordion__body">
+                <p>
+                  Digital Innovation One. 2024. 87h.
+                </p>
+                <p>
+                  O Bootcamp Santander 2024 – Backend com Java oferece uma formação completa em desenvolvimento backend
+                  usando Java e Spring. O programa aborda desde fundamentos da linguagem até criação de APIs e boas
+                  práticas de mercado. Os participantes realizam projetos práticos para desenvolver portfólio e ganhar
+                  experiência real. Ao final, o aluno estará preparado para atuar em aplicações corporativas e processos
+                  seletivos da área.
+                </p>
+              </div>
+            </div>
+            <div class="accordion__item">
+              <button class="accordion__header">
+                <span>
+                  Banco de Dados SQL e NoSQL Para Desenvolvedores Back-end DIO
+                </span>
+                <i class="bi bi-caret-down-fill"></i>
+              </button>
+              <div class="accordion__body">
+                <p>
+                  Digital Innovation One. 2024. 6h.
+                </p>
+                <p>
+                  O curso Banco de Dados SQL e NoSQL para Desenvolvedores Back-end apresenta os principais conceitos de armazenamento de dados modernos. Aborda modelagem, consultas SQL, manipulação de dados e fundamentos de bancos NoSQL. Inclui prática com sistemas amplamente usados, como MySQL e MongoDB. Ao final, o aluno entende como escolher e aplicar o tipo de banco ideal em projetos reais.
+                </p>
+              </div>
+            </div>
+            <div class="accordion__item">
+              <button class="accordion__header end">
+                <span>Ri Happy - Front-end do Zero #2</span>
+                <i class="bi bi-caret-down-fill"></i>
+              </button>
+              <div class="accordion__body end">
+                <p>
+                  Digital Innovation One. 2025. 75h.
+                </p>
+                <p>
+                  O curso Ri Happy – Front-end do Zero #2 introduz os fundamentos do desenvolvimento web com HTML, CSS e JavaScript. Ensina como estruturar páginas, aplicar estilos modernos e adicionar interatividade. Os alunos criam projetos práticos para formar portfólio desde o início. Ao final, estarão preparados para construir interfaces responsivas e bem estruturadas.
+                </p>
+              </div>
+            </div>
+          </div>
+  </section>
+
+  <section id="contato" class="contact">
+    <h2>Contate-me</h2>
+    <p>Estou disponível para serviços e novas conexões. Contate-me via
+      e-mail e conecte-se comigo através das minhas redes sociais.
+    </p>
+    <ul class="menu menu--social">
+      <li>
+        <a class="menu__link" href="https://github.com/Felipexvv" target="_blank">
+          <i class="menu__icon bi bi-github"></i>
+          <span>GitHub</span>
+        </a>
+      </li>
+      <li>
+        <a class="menu__link" href="https://www.linkedin.com/in/felipexvv/" target="_blank">
+          <i class="menu__icon bi bi-linkedin"></i>
+          <span>LinkedIn</span>
+        </a>
+      </li>
+      <li>
+        <a class="menu__link" href="" target="_blank">
+          <i class="menu__icon bi bi-instagram"></i>
+          <span>Instagram</span>
+        </a>
+      </li>
+    </ul>
+    <a href="mailto:felipexvv@gmail.com">
+      <button class="btn btn--primary">
+        <span class="email">felipexvv@gmail.com</span>
+      </button>
+    </a>
+  </section>
+
+  <footer>
+    <p>
+      © 2025. Portfólio desenvolvido para fins educativos no Lab "Construindo seu Portfolio Front-end do Zero" da
+      <a href="https://www.dio.me/" target="_blank">Digital Innovation One</a> por
+      <a href="https://github.com/Felipexvv" target="_blank">Luiz Felipe Oliveira</a>.
+    </p>
+  </footer>
+  <script src="assets/js/scripts.js"></script>
+</body>
+
+</html>
